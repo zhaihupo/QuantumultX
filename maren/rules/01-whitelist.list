@@ -17,3 +17,6 @@ DOMAIN,analytics.strava.com
 DOMAIN,msg.umeng.com
 DOMAIN,msg.umengcloud.com
 DOMAIN-SUFFIX,stats.qiumibao.com
+
+# dnshe.com 直连可达, 避免兜底绕道代理
+DOMAIN-SUFFIX,dnshe.com
