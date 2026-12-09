@@ -1,0 +1,315 @@
+# Streaming Media
+# (Live)
+# > Twitch
+host-suffix, ext-twitch.tv
+host-suffix, jtvnw.net
+host-suffix, ttvnw.net
+host-suffix, twitch.tv
+host-suffix, twitchcdn.net
+host-suffix, twitch-ext.rootonline.de
+# (Music)
+# > Deezer
+user-agent, Deezer*
+host-suffix, deezer.com
+host-suffix, dzcdn.net
+# > JOOX
+user-agent, JOOX*
+user-agent, WeMusic*
+host-suffix, joox.com
+host-keyword, jooxweb-api
+# > KKBOX
+host-suffix, kkbox.com
+host-suffix, kkbox.com.tw
+host-suffix, kfs.io
+# > Pandora
+user-agent, Pandora*
+host-suffix, pandora.com
+# > SoundCloud
+user-agent, SoundCloud*
+host-suffix, p-cdn.us
+host-suffix, sndcdn.com
+host-suffix, soundcloud.com
+# > Spotify
+user-agent, Spotify*
+host-suffix, pscdn.co
+host-suffix, scdn.co
+host-suffix, spotify.com
+host-suffix, spoti.fi
+host-keyword, spotify.com
+host-keyword, -spotify-com
+# > TIDAL
+user-agent, TIDAL*
+host-suffix, tidal.com
+# > YouTubeMusic
+user-agent, com.google.ios.youtubemusic*
+user-agent, YouTubeMusic*
+# (Podcast)
+# > Himalaya
+user-agent, Himalaya*
+host-suffix, himalaya.com
+# > Overcast
+user-agent, Overcast*
+host-suffix, overcast.fm
+# (Video)
+# > AbemaTV
+user-agent, AbemaTV*
+host-suffix, abema.io
+host-suffix, abema.tv
+host-suffix, abema-tv.com
+host-suffix, ameba.jp
+host-suffix, hayabusa.io
+host-suffix, hayabusa.media
+host, api-abematv.bucketeer.jp
+host-keyword, abematv.akamaized.net
+# > All 4
+user-agent, All4*
+host-suffix, c4assets.com
+host-suffix, channel4.com
+# > Amazon Prime Video
+user-agent, InstantVideo.US*
+user-agent, Prime%20Video*
+host-suffix, aiv-cdn.net
+host-suffix, aiv-delivery.net
+host-suffix, amazonvideo.com
+host-suffix, media-amazon.com
+host-suffix, primevideo.com
+host-suffix, pv-cdn.net
+host, atv-ps.amazon.com
+host, fls-na.amazon.com
+host, avodmp4s3ww-a.akamaihd.net
+host, d25xi40x97liuc.cloudfront.net
+host, dmqdd6hw24ucf.cloudfront.net
+host, dmqdd6hw24ucf.cloudfront.net
+host, d22qjgkvxw22r6.cloudfront.net
+host, d1v5ir2lpwr8os.cloudfront.net
+host, d27xxe7juh1us6.cloudfront.net
+# DOMAIN,www.amazon.com
+host-keyword, avoddashs
+# > Apple Music TV
+host, tv.applemusic.com
+# > Apple TV
+host, linear.tv.apple.com
+host, play-edge.itunes.apple.com
+host, uts-api.itunes.apple.com
+# > Bahamut
+user-agent, Anime*
+host-suffix, bahamut.com.tw
+host-suffix, gamer.com.tw
+host, bahamut.akamaized.net
+host, gamer-cds.cdn.hinet.net
+host, gamer2-cds.cdn.hinet.net
+# > BBC iPlayer
+user-agent, BBCiPlayer*
+host-suffix, bbc.co.uk
+host-suffix, bbci.co.uk
+host-keyword, bbcfmt
+host-keyword, uk-live
+# > bilibili Intl
+host-suffix, biliintl.com
+host, apm-misaka.biliapi.net
+host, p.bstarstatic.com
+host, p-bstarstatic.akamaized.net
+host, upos-bstar-mirrorakam.akamaized.net
+host, upos-bstar1-mirrorakam.akamaized.net
+# > DAZN
+user-agent, DAZN*
+host-suffix, dazn.com
+host-suffix, dazn-api.com
+host-suffix, dazndn.com
+host-suffix, indazn.com
+host, d151l6v8er5bdm.cloudfront.net
+host-keyword, voddazn
+# > discovery+
+user-agent, DPlus*
+user-agent, discovery+*
+host-suffix, disco-api.com
+host-suffix, discoveryplus.co.uk
+host-suffix, discoveryplus.com
+host-suffix, discoveryplus.in
+host-suffix, dnitv.com
+# DOMAIN,go-prod-vz.akamaized.net
+host, x-default-stgec.uplynk.com
+host-keyword, discovery.uplynk.com
+# > Disney+
+user-agent, Disney+*
+host-suffix, bamgrid.com
+host-suffix, disneyplus.com
+host-suffix, disney-plus.net
+host-suffix, disneystreaming.com
+host-suffix, dssott.com
+host, cdn.registerdisney.go.com
+# > DMM
+host-suffix, dmm.co.jp
+host-suffix, dmm.com
+host-suffix, dmm-extension.com
+# > encoreTVB
+user-agent, encoreTVB*
+host-suffix, encoretvb.com
+host, edge.api.brightcove.com
+host, bcbolt446c5271-a.akamaihd.net
+# > Hami Video
+host-suffix, ott.hinet.net
+host-suffix, hamivideo.hinet.net
+host, hls-hichannel.cdn.hinet.net
+host-keyword, hamivideo.cdn.hinet.net
+# > HBO NOW & Max
+user-agent, HBO%20NOW*
+host-suffix, hbo.com
+host-suffix, hbogo.com
+host-suffix, hbonow.com
+user-agent, HBOMAX*
+host-suffix, hbomax.com
+host-suffix, hbomaxcdn.com
+# > HBO Asia
+user-agent, HBO%20GO%20PROD*
+host-suffix, hbogoasia.com
+host-suffix, hbogoasia.hk
+host-keyword, .hbogoasia.
+host, 44wilhpljf.execute-api.ap-southeast-1.amazonaws.com
+host, bcbolthboa-a.akamaihd.net
+host, cf-images.ap-southeast-1.prod.boltdns.net
+host, dai3fd1oh325y.cloudfront.net
+host, hboasia1-i.akamaihd.net
+host, hboasia2-i.akamaihd.net
+host, hboasia3-i.akamaihd.net
+host, hboasia4-i.akamaihd.net
+host, hboasia5-i.akamaihd.net
+host, hboasialive.akamaized.net
+host, hbogoprod-vod.akamaized.net
+host, hbolb.onwardsmg.com
+host, hbounify-prod.evergent.com
+host, players.brightcove.net
+host, s3-ap-southeast-1.amazonaws.com
+# > 华文电视
+user-agent, HWTVMobile*
+host-suffix, 5itv.tv
+host-suffix, ocnttv.com
+# > Hulu
+host-suffix, hulu.com
+host-suffix, huluim.com
+host-suffix, hulustream.com
+# > Hulu / フールー
+host-suffix, happyon.jp
+host-suffix, hjholdings.jp
+host-suffix, hulu.jp
+# > ITV
+user-agent, ITV_Player*
+host-suffix, itv.com
+host-suffix, itvstatic.com
+host, itvpnpmobile-a.akamaihd.net
+# > KKTV
+user-agent, KKTV*
+user-agent, com.kktv.ios.kktv*
+host-suffix, kktv.com.tw
+host-suffix, kktv.me
+host, kktv-theater.kk.stream
+host, theater-kktv.cdn.hinet.net
+# > LINE TV
+user-agent, LINE%20TV*
+host-suffix, linetv.tw
+host, d3c7rimkq79yfu.cloudfront.net
+# > LiTV
+host-suffix, litv.tv
+host, litvfreemobile-hichannel.cdn.hinet.net
+# > My5
+user-agent, My5*
+host-suffix, channel5.com
+host-suffix, my5.tv
+host, d349g9zuie06uo.cloudfront.net
+# > myTV SUPER
+user-agent, mytv*
+host-suffix, mytvsuper.com
+host-suffix, tvb.com
+# > Naver TV
+user-agent, Naver%20TV*
+host-suffix, naver.com
+host-suffix, smartmediarep.com
+# > Netflix
+user-agent, Argo*
+host-suffix, netflix.com
+host-suffix, netflix.net
+host-suffix, nflxext.com
+host-suffix, nflximg.com
+host-suffix, nflximg.net
+host-suffix, nflxso.net
+host-suffix, nflxvideo.net
+host-keyword, netflixdnstest
+host-keyword, apiproxy-device-prod-nlb-
+host-keyword, dualstack.apiproxy-
+# GEOIP,NETFLIX,no-resolve
+# > niconico
+user-agent, Niconico*
+host-suffix, dmc.nico
+host-suffix, nicovideo.jp
+host-suffix, nimg.jp
+# > Now E
+host-suffix, nowe.com
+host-suffix, nowestatic.com
+# > Paramount+
+user-agent, PPlus*
+host-suffix, cbsi.com
+host-suffix, cbsaavideo.com
+host-suffix, cbsivideo.com
+host-suffix, paramountplus.com
+host-suffix, pplusstatic.com
+host, cbsi.live.ott.irdeto.com
+host, cbsplaylistserver.aws.syncbak.com
+host, cbsservice.aws.syncbak.com
+host, link.theplatform.com
+# > PBS
+user-agent, PBS*
+host-suffix, pbs.org
+# > Peacock
+user-agent, PeacockMobile*
+host-suffix, peacocktv.com
+# > Pornhub
+host-suffix, phncdn.com
+host-suffix, phprcdn.com
+host-suffix, pornhub.com
+host-suffix, pornhubpremium.com
+# > 台湾好
+user-agent, TaiwanGood*
+host-suffix, skyking.com.tw
+host, hamifans.emome.net
+# > TikTok
+user-agent, TikTok*
+host-suffix, byteoversea.com
+host-suffix, ibytedtos.com
+host-suffix, muscdn.com
+host-suffix, musical.ly
+host-suffix, tiktok.com
+host-suffix, tik-tokapi.com
+host-suffix, tiktokcdn.com
+host-suffix, tiktokv.com
+host-keyword, tiktokcdn-
+# > TVer
+user-agent, TVer-Release*
+host-suffix, tver.jp
+host, edge.api.brightcove.com
+# > ViuTV
+user-agent, Viu*
+host-suffix, viu.com
+host-suffix, viu.tv
+host, api.viu.now.com
+host, d1k2us671qcoau.cloudfront.net
+host, d2anahhhmp1ffz.cloudfront.net
+host, dfp6rglgjqszk.cloudfront.net
+# > WeTV
+user-agent, WeTV*
+host-suffix, wetv.vip
+host-suffix, wetvinfo.com
+# > YouTube
+user-agent, com.google.ios.youtube*
+user-agent, YouTube*
+host-suffix, googlevideo.com
+host-suffix, withyoutube.com
+host-suffix, youtu.be
+host-suffix, youtube.com
+host-suffix, youtubeeducation.com
+host-suffix, youtubegaming.com
+host-suffix, youtubekids.com
+host-suffix, youtube-nocookie.com
+host-suffix, yt.be
+host-suffix, ytimg.com
+host, youtubei.googleapis.com
+host, yt3.ggpht.com
