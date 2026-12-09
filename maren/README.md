@@ -17,18 +17,18 @@ v2 回归参考源的成熟做法：**分层独立 + force-policy + 动态策略
 
 | 层 | 文件 | 策略 | 说明 |
 |---|---|---|---|
-| ① | `01-白名单修正.list` | direct | 修正误杀，已剔除 Google 系（避免误走直连） |
-| ② | `02-广告拦截-ADLite.list` | reject | deezertidal ADLite 轻量广告库 5.7 万条 |
-| ③ | `03-微信直连.list` | direct | 微信/QQ 直连 |
-| ④ | `04-Gemini.list` | Gemini | Gemini 系 |
-| ⑤ | `05-GoogleVoice.list` | 美国节点 | Google Voice |
-| ⑥ | `06-Google.list` | Google日本 | Google 全系 → 日本家宽 |
-| ⑦ | `07-AI.list` | AI | AI 服务（ChatGPT/Claude 等） |
-| ⑧ | `08-Spotify.list` | Spotify | Spotify |
-| ⑨ | `09-国际媒体.list` | 国际媒体 | 国际流媒体 |
-| ⑩ | `10-哔哩哔哩.list` | 哔哩哔哩 | B站 |
-| ⑪ | `11-国内IP.list` | direct | 国内 IP 段直连（1 万条 CIDR） |
-| ⑫ | `12-Global兜底.list` | 全球加速 | 剩余海外域名兜底（4.7 万条） |
+| ① | `01-whitelist.list` | direct | 修正误杀，已剔除 Google 系（避免误走直连） |
+| ② | `02-adblock-ADLite.list` | reject | deezertidal ADLite 轻量广告库 5.7 万条 |
+| ③ | `03-wechat-direct.list` | direct | 微信/QQ 直连 |
+| ④ | `04-gemini.list` | Gemini | Gemini 系 |
+| ⑤ | `05-googlevoice.list` | 美国节点 | Google Voice |
+| ⑥ | `06-google.list` | Google日本 | Google 全系 → 日本家宽 |
+| ⑦ | `07-ai.list` | AI | AI 服务（ChatGPT/Claude 等） |
+| ⑧ | `08-spotify.list` | Spotify | Spotify |
+| ⑨ | `09-streaming.list` | 国际媒体 | 国际流媒体 |
+| ⑩ | `10-bilibili.list` | 哔哩哔哩 | B站 |
+| ⑪ | `11-cn-ip.list` | direct | 国内 IP 段直连（1 万条 CIDR） |
+| ⑫ | `12-global.list` | 全球加速 | 剩余海外域名兜底（4.7 万条） |
 
 ## 订阅方式
 
@@ -37,18 +37,18 @@ v2 回归参考源的成熟做法：**分层独立 + force-policy + 动态策略
 把下面这段加进你的 `[filter_remote]`（策略和图标按需微调）：
 
 ```
-https://cdn.jsdelivr.net/gh/zhaihupo/QuantumultX@master/maren/rules/01-白名单修正.list, tag=白名单修正, force-policy=direct, update-interval=86400, opt-parser=true, enabled=true
-https://cdn.jsdelivr.net/gh/zhaihupo/QuantumultX@master/maren/rules/02-广告拦截-ADLite.list, tag=广告拦截, force-policy=reject, update-interval=86400, opt-parser=true, enabled=true
-https://cdn.jsdelivr.net/gh/zhaihupo/QuantumultX@master/maren/rules/03-微信直连.list, tag=微信直连, force-policy=direct, update-interval=86400, opt-parser=false, enabled=true
-https://cdn.jsdelivr.net/gh/zhaihupo/QuantumultX@master/maren/rules/04-Gemini.list, tag=Gemini, force-policy=Gemini, update-interval=86400, opt-parser=true, enabled=true
-https://cdn.jsdelivr.net/gh/zhaihupo/QuantumultX@master/maren/rules/05-GoogleVoice.list, tag=GoogleVoice, force-policy=美国节点, update-interval=86400, opt-parser=true, enabled=true
-https://cdn.jsdelivr.net/gh/zhaihupo/QuantumultX@master/maren/rules/06-Google.list, tag=Google, force-policy=Google日本, update-interval=86400, opt-parser=false, enabled=true
-https://cdn.jsdelivr.net/gh/zhaihupo/QuantumultX@master/maren/rules/07-AI.list, tag=AI, force-policy=AI, update-interval=86400, opt-parser=true, enabled=true
-https://cdn.jsdelivr.net/gh/zhaihupo/QuantumultX@master/maren/rules/08-Spotify.list, tag=Spotify, force-policy=Spotify, update-interval=86400, opt-parser=false, enabled=true
-https://cdn.jsdelivr.net/gh/zhaihupo/QuantumultX@master/maren/rules/09-国际媒体.list, tag=国际媒体, force-policy=国际媒体, update-interval=86400, opt-parser=true, enabled=true
-https://cdn.jsdelivr.net/gh/zhaihupo/QuantumultX@master/maren/rules/10-哔哩哔哩.list, tag=哔哩哔哩, force-policy=哔哩哔哩, update-interval=86400, opt-parser=true, enabled=true
-https://cdn.jsdelivr.net/gh/zhaihupo/QuantumultX@master/maren/rules/11-国内IP.list, tag=国内IP, force-policy=direct, update-interval=86400, opt-parser=true, enabled=true
-https://cdn.jsdelivr.net/gh/zhaihupo/QuantumultX@master/maren/rules/12-Global兜底.list, tag=Global, force-policy=全球加速, update-interval=86400, opt-parser=true, enabled=true
+https://cdn.jsdelivr.net/gh/zhaihupo/QuantumultX@master/maren/rules/01-whitelist.list, tag=白名单修正, force-policy=direct, update-interval=86400, opt-parser=true, enabled=true
+https://cdn.jsdelivr.net/gh/zhaihupo/QuantumultX@master/maren/rules/02-adblock-ADLite.list, tag=广告拦截, force-policy=reject, update-interval=86400, opt-parser=true, enabled=true
+https://cdn.jsdelivr.net/gh/zhaihupo/QuantumultX@master/maren/rules/03-wechat-direct.list, tag=微信直连, force-policy=direct, update-interval=86400, opt-parser=false, enabled=true
+https://cdn.jsdelivr.net/gh/zhaihupo/QuantumultX@master/maren/rules/04-gemini.list, tag=Gemini, force-policy=Gemini, update-interval=86400, opt-parser=true, enabled=true
+https://cdn.jsdelivr.net/gh/zhaihupo/QuantumultX@master/maren/rules/05-googlevoice.list, tag=GoogleVoice, force-policy=美国节点, update-interval=86400, opt-parser=true, enabled=true
+https://cdn.jsdelivr.net/gh/zhaihupo/QuantumultX@master/maren/rules/06-google.list, tag=Google, force-policy=Google日本, update-interval=86400, opt-parser=false, enabled=true
+https://cdn.jsdelivr.net/gh/zhaihupo/QuantumultX@master/maren/rules/07-ai.list, tag=AI, force-policy=AI, update-interval=86400, opt-parser=true, enabled=true
+https://cdn.jsdelivr.net/gh/zhaihupo/QuantumultX@master/maren/rules/08-spotify.list, tag=Spotify, force-policy=Spotify, update-interval=86400, opt-parser=false, enabled=true
+https://cdn.jsdelivr.net/gh/zhaihupo/QuantumultX@master/maren/rules/09-streaming.list, tag=国际媒体, force-policy=国际媒体, update-interval=86400, opt-parser=true, enabled=true
+https://cdn.jsdelivr.net/gh/zhaihupo/QuantumultX@master/maren/rules/10-bilibili.list, tag=哔哩哔哩, force-policy=哔哩哔哩, update-interval=86400, opt-parser=true, enabled=true
+https://cdn.jsdelivr.net/gh/zhaihupo/QuantumultX@master/maren/rules/11-cn-ip.list, tag=国内IP, force-policy=direct, update-interval=86400, opt-parser=true, enabled=true
+https://cdn.jsdelivr.net/gh/zhaihupo/QuantumultX@master/maren/rules/12-global.list, tag=Global, force-policy=全球加速, update-interval=86400, opt-parser=true, enabled=true
 ```
 
 ### 方式 B：订阅完整配置
