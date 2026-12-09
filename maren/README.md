@@ -37,18 +37,18 @@ v2 回归参考源的成熟做法：**分层独立 + force-policy + 动态策略
 把下面这段加进你的 `[filter_remote]`（策略和图标按需微调）：
 
 ```
-https://cdn.jsdelivr.net/gh/zhaihupo/QuantumultX@master/maren/rules/01-whitelist.list, tag=白名单修正, force-policy=direct, update-interval=86400, opt-parser=true, enabled=true
-https://cdn.jsdelivr.net/gh/zhaihupo/QuantumultX@master/maren/rules/02-adblock-ADLite.list, tag=广告拦截, force-policy=reject, update-interval=86400, opt-parser=true, enabled=true
-https://cdn.jsdelivr.net/gh/zhaihupo/QuantumultX@master/maren/rules/03-wechat-direct.list, tag=微信直连, force-policy=direct, update-interval=86400, opt-parser=false, enabled=true
-https://cdn.jsdelivr.net/gh/zhaihupo/QuantumultX@master/maren/rules/04-gemini.list, tag=Gemini, force-policy=Gemini, update-interval=86400, opt-parser=true, enabled=true
-https://cdn.jsdelivr.net/gh/zhaihupo/QuantumultX@master/maren/rules/05-googlevoice.list, tag=GoogleVoice, force-policy=美国节点, update-interval=86400, opt-parser=true, enabled=true
-https://cdn.jsdelivr.net/gh/zhaihupo/QuantumultX@master/maren/rules/06-google.list, tag=Google, force-policy=Google日本, update-interval=86400, opt-parser=false, enabled=true
-https://cdn.jsdelivr.net/gh/zhaihupo/QuantumultX@master/maren/rules/07-ai.list, tag=AI, force-policy=AI, update-interval=86400, opt-parser=true, enabled=true
-https://cdn.jsdelivr.net/gh/zhaihupo/QuantumultX@master/maren/rules/08-spotify.list, tag=Spotify, force-policy=Spotify, update-interval=86400, opt-parser=false, enabled=true
-https://cdn.jsdelivr.net/gh/zhaihupo/QuantumultX@master/maren/rules/09-streaming.list, tag=国际媒体, force-policy=国际媒体, update-interval=86400, opt-parser=true, enabled=true
-https://cdn.jsdelivr.net/gh/zhaihupo/QuantumultX@master/maren/rules/10-bilibili.list, tag=哔哩哔哩, force-policy=哔哩哔哩, update-interval=86400, opt-parser=true, enabled=true
-https://cdn.jsdelivr.net/gh/zhaihupo/QuantumultX@master/maren/rules/11-cn-ip.list, tag=国内IP, force-policy=direct, update-interval=86400, opt-parser=true, enabled=true
-https://cdn.jsdelivr.net/gh/zhaihupo/QuantumultX@master/maren/rules/12-global.list, tag=Global, force-policy=全球加速, update-interval=86400, opt-parser=true, enabled=true
+https://raw.githubusercontent.com/zhaihupo/QuantumultX/master/maren/rules/01-whitelist.list, tag=白名单修正, force-policy=direct, update-interval=86400, opt-parser=true, enabled=true
+https://raw.githubusercontent.com/zhaihupo/QuantumultX/master/maren/rules/02-adblock-ADLite.list, tag=广告拦截, force-policy=reject, update-interval=86400, opt-parser=true, enabled=true
+https://raw.githubusercontent.com/zhaihupo/QuantumultX/master/maren/rules/03-wechat-direct.list, tag=微信直连, force-policy=direct, update-interval=86400, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/zhaihupo/QuantumultX/master/maren/rules/04-gemini.list, tag=Gemini, force-policy=Gemini, update-interval=86400, opt-parser=true, enabled=true
+https://raw.githubusercontent.com/zhaihupo/QuantumultX/master/maren/rules/05-googlevoice.list, tag=GoogleVoice, force-policy=美国节点, update-interval=86400, opt-parser=true, enabled=true
+https://raw.githubusercontent.com/zhaihupo/QuantumultX/master/maren/rules/06-google.list, tag=Google, force-policy=Google日本, update-interval=86400, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/zhaihupo/QuantumultX/master/maren/rules/07-ai.list, tag=AI, force-policy=AI, update-interval=86400, opt-parser=true, enabled=true
+https://raw.githubusercontent.com/zhaihupo/QuantumultX/master/maren/rules/08-spotify.list, tag=Spotify, force-policy=Spotify, update-interval=86400, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/zhaihupo/QuantumultX/master/maren/rules/09-streaming.list, tag=国际媒体, force-policy=国际媒体, update-interval=86400, opt-parser=true, enabled=true
+https://raw.githubusercontent.com/zhaihupo/QuantumultX/master/maren/rules/10-bilibili.list, tag=哔哩哔哩, force-policy=哔哩哔哩, update-interval=86400, opt-parser=true, enabled=true
+https://raw.githubusercontent.com/zhaihupo/QuantumultX/master/maren/rules/11-cn-ip.list, tag=国内IP, force-policy=direct, update-interval=86400, opt-parser=true, enabled=true
+https://raw.githubusercontent.com/zhaihupo/QuantumultX/master/maren/rules/12-global.list, tag=Global, force-policy=全球加速, update-interval=86400, opt-parser=true, enabled=true
 ```
 
 ### 方式 B：订阅完整配置
