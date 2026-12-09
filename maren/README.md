@@ -27,7 +27,7 @@
 在 Quantumult X 的 `[filter_remote]` 中加入：
 
 ```
-https://raw.githubusercontent.com/zhaihupo/QuantumultX/master/maren/rules.conf, tag=Maren规则, force-policy=direct, update-interval=86400, opt-parser=true, enabled=true
+https://cdn.jsdelivr.net/gh/zhaihupo/QuantumultX@master/maren/rules.conf, tag=Maren规则, force-policy=direct, update-interval=86400, opt-parser=true, enabled=true
 ```
 
 **重要**：每条规则自带策略列（direct/reject/X/Telegram/Gemini/Google日本/AI/Spotify/国际媒体/哔哩哔哩/全球加速），这些策略组需在你的 `[policy]` 中存在。`force-policy=direct` 只是兜底默认值，规则内的策略列优先。
