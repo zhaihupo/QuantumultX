@@ -8,33 +8,33 @@
 # IP-CIDR: 2
 # USER-AGENT: 1
 # TOTAL: 30
-host, audio4-ak-spotify-com.akamaized.net
-host, cdn-spotify-experiments.conductrics.com
-host, heads-ak-spotify-com.akamaized.net
-host, spotify.com.edgesuite.net
-host, spotify.map.fastly.net
-host, spotify.map.fastlylb.net
-host-suffix, audio-ak-spotify-com.akamaized.net
-host-suffix, byspotify.com
-host-suffix, heads4-ak-spotify-com.akamaized.net
-host-suffix, pscdn.co
-host-suffix, scdn.co
-host-suffix, spoti.fi
-host-suffix, spotify-com.akamaized.net
-host-suffix, spotify-everywhere.com
-host-suffix, spotify.app.link
-host-suffix, spotify.com
-host-suffix, spotify.design
-host-suffix, spotifycdn.com
-host-suffix, spotifycdn.net
-host-suffix, spotifycharts.com
-host-suffix, spotifycodes.com
-host-suffix, spotifyforbrands.com
-host-suffix, spotifyjobs.com
-host-suffix, spotifynewsroom.jp
-host-suffix, spotilocal.com
-host-suffix, tospotify.com
-host-keyword, spotify
-user-agent, Spotify*
-ip-cidr, 104.154.127.126/32
-ip-cidr, 35.186.224.47/32
+HOST,audio4-ak-spotify-com.akamaized.net,Spotify
+HOST,cdn-spotify-experiments.conductrics.com,Spotify
+HOST,heads-ak-spotify-com.akamaized.net,Spotify
+HOST,spotify.com.edgesuite.net,Spotify
+HOST,spotify.map.fastly.net,Spotify
+HOST,spotify.map.fastlylb.net,Spotify
+HOST-SUFFIX,audio-ak-spotify-com.akamaized.net,Spotify
+HOST-SUFFIX,byspotify.com,Spotify
+HOST-SUFFIX,heads4-ak-spotify-com.akamaized.net,Spotify
+HOST-SUFFIX,pscdn.co,Spotify
+HOST-SUFFIX,scdn.co,Spotify
+HOST-SUFFIX,spoti.fi,Spotify
+HOST-SUFFIX,spotify-com.akamaized.net,Spotify
+HOST-SUFFIX,spotify-everywhere.com,Spotify
+HOST-SUFFIX,spotify.app.link,Spotify
+HOST-SUFFIX,spotify.com,Spotify
+HOST-SUFFIX,spotify.design,Spotify
+HOST-SUFFIX,spotifycdn.com,Spotify
+HOST-SUFFIX,spotifycdn.net,Spotify
+HOST-SUFFIX,spotifycharts.com,Spotify
+HOST-SUFFIX,spotifycodes.com,Spotify
+HOST-SUFFIX,spotifyforbrands.com,Spotify
+HOST-SUFFIX,spotifyjobs.com,Spotify
+HOST-SUFFIX,spotifynewsroom.jp,Spotify
+HOST-SUFFIX,spotilocal.com,Spotify
+HOST-SUFFIX,tospotify.com,Spotify
+HOST-KEYWORD,spotify,Spotify
+USER-AGENT,Spotify*,Spotify
+IP-CIDR,104.154.127.126/32,Spotify
+IP-CIDR,35.186.224.47/32,Spotify

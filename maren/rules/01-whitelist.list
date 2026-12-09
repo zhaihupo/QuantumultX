@@ -1,19 +1,19 @@
 # 白名单修正(已剔除Google系, 避免误走direct)
-host-suffix, umiwi.com
-host, app.adjust.com
-host, app.appsflyer.com
-host, bdtj.tagtic.cn
-host, log.mmstat.com
-host, sycm.mmstat.com
-host-suffix, bilivideo.cn
-host-suffix, bilivideo.com
-host, fairplay.l.qq.com
-host, livew.l.qq.com
-host, vd.l.qq.com
-host, vi.l.qq.com
-host-suffix, dns.weixin.qq.com.cn
-host-suffix, dns.weixin.qq.com
-host, analytics.strava.com
-host, msg.umeng.com
-host, msg.umengcloud.com
-host-suffix, stats.qiumibao.com
+DOMAIN-SUFFIX,umiwi.com
+DOMAIN,app.adjust.com
+DOMAIN,app.appsflyer.com
+DOMAIN,bdtj.tagtic.cn
+DOMAIN,log.mmstat.com
+DOMAIN,sycm.mmstat.com
+DOMAIN-SUFFIX,bilivideo.cn
+DOMAIN-SUFFIX,bilivideo.com
+DOMAIN,fairplay.l.qq.com
+DOMAIN,livew.l.qq.com
+DOMAIN,vd.l.qq.com
+DOMAIN,vi.l.qq.com
+DOMAIN-SUFFIX,dns.weixin.qq.com.cn
+DOMAIN-SUFFIX,dns.weixin.qq.com
+DOMAIN,analytics.strava.com
+DOMAIN,msg.umeng.com
+DOMAIN,msg.umengcloud.com
+DOMAIN-SUFFIX,stats.qiumibao.com
